@@ -192,7 +192,7 @@
       deliv_0: "Previous Work:",
       deliv_0_v: "The Last Tenant / Extra Time",
       deliv_1: "Available Now:",
-      deliv_1_v: "Pitch Deck (10-page) & Full 70-page Screenplay (EN / 繁中)",
+      deliv_1_v: "Pitch Deck (10-page) & Full 90-page Screenplay (EN / 繁中)",
       deliv_2: "Upon Request:",
       deliv_2_v: "Scene-by-Scene Breakdown & Director’s Visual Lookbook",
       deliv_3: "Direct Email:",
@@ -394,7 +394,7 @@
       deliv_0: "過往作品：",
       deliv_0_v: "《The Last Tenant》 / 《Extra Time》",
       deliv_1: "現可提供：",
-      deliv_1_v: "企劃提案簡報（10 頁 Pitch Deck）與 70 頁完整雙語劇本",
+      deliv_1_v: "企劃提案簡報（10 頁 Pitch Deck）與 90 頁完整雙語劇本",
       deliv_2: "洽詢提供：",
       deliv_2_v: "分場大綱、視覺情緒板與詳細預算表",
       deliv_3: "直接聯繫：",
@@ -712,7 +712,7 @@
 
       const subject = encodeURIComponent(`[Gold Mountain Pitch] ${role} Inquiry — ${name}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nOrganization: ${org || "N/A"}\nEmail: ${email}\nTrack: ${role}\nBudget Tier Modeled: ${currentTier.toUpperCase()} (${currentCurr})\n\nNotes:\n${msg || "Requesting the 70-page screenplay and pitch call."}`
+        `Name: ${name}\nOrganization: ${org || "N/A"}\nEmail: ${email}\nTrack: ${role}\nBudget Tier Modeled: ${currentTier.toUpperCase()} (${currentCurr})\n\nNotes:\n${msg || "Requesting the 90-page screenplay and pitch call."}`
       );
       const mailtoUrl = `mailto:wyattkidd@gmail.com?subject=${subject}&body=${body}`;
 
